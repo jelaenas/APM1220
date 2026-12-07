@@ -3,7 +3,7 @@ This repository contains a reproducible  cluster analysis of the UCI Wholesale C
 
 ## **Dataset**
 The dataset is taken from UCI Machine Learning Repository — Wholesale Customers (https://archive.ics.uci.edu/dataset/292/wholesale+customers), with the notebook
-directly downloading it using ucimlrepo (fetch_ucirepo(id=292)). Channel and Region are used only for supplementary cluster profiling and are not included in distance calculations.
+directly downloading it using ucimlrepo (fetch_ucirepo(id=292)). Alternatively, the CSV file for the dataset can also be found in this repository. Channel and Region are used only for supplementary cluster profiling and are not included in distance calculations.
 
 ## **Reproduce the analysis**
 1. Clone or download this repository.
