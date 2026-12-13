@@ -1,1 +1,18 @@
+## **Project title**
+Multivariate Statistical Analysis of Vinho Verde Wines
 
+## **Dataset source** 
+**UCI Wine Quality Dataset** – Physicochemical properties and sensory quality ratings of
+Portuguese red and white wines.
+https://archive.ics.uci.edu/dataset/186/wine+quality
+
+Both datasets (winequality-red and winequality-white) can be found in this folder (APM1220/SAs/SA/dataset)
+
+## **Software/packages used**
+R was used, specifically in a Colab Notebook.
+Packages: tidyverse (dplyr, tidyr, ggplot2, readr, tibble, stringr, forcats, purrr), knitr, rpart, rpart.plot, MASS (lda, qda, isoMDS), heplots (boxM), car (vif), pROC (roc, auc), cluster (silhouette), mclust (Mclust, adjustedRandIndex), gridExtra (grid.arrange), and stats (hclust, kmeans, dist, cmdscale, chisq.test, svd, prcomp).   
+
+## **Instructions for reproducing the analysis**
+1. Download the code, and the datasets.
+2. Make sure they are in the same folder.
+3. Run the code.
