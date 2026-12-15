@@ -12,5 +12,5 @@ directly downloading it using ucimlrepo (fetch_ucirepo(id=292)). Alternatively, 
 4. Run all cells from top to bottom while connected to the internet so the notebook can retrieve the dataset from UCI.
 
 ## **Reproducibility notes**
-- Random seed: 42.
+- Random seed: 1220.
 - Cluster labels are arbitrary identifiers, not pre-existing customer categories.
